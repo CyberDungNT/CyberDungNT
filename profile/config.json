@@ -1,0 +1,73 @@
+{
+  "username": "CyberDungNT",
+  "shortName": "TIENDUNG",
+  "fullName": "Nguyễn Tiến Dũng",
+  "role": "React developer building ERP and learning web apps",
+  "location": "Hanoi, Vietnam",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 872, "top": 922, "size": 290 },
+    "outline": [
+      [830, 1295], [840, 1265], [880, 1230], [940, 1195], [965, 1165], [962, 1150], [946, 1120], [937, 1095], [932, 1063],
+      [935, 1056], [930, 995], [935, 974], [950, 954], [973, 940], [1000, 933], [1040, 934], [1067, 949], [1088, 970],
+      [1095, 987], [1092, 1046], [1101, 1051], [1104, 1065], [1096, 1100], [1089, 1102], [1083, 1145], [1094, 1167],
+      [1130, 1182], [1180, 1197], [1220, 1217], [1220, 1295]
+    ]
+  },
+  "about": [
+    { "message": "Rebuild my GitHub profile out of animated squares", "date": "Dec 2026" },
+    { "message": "Build an ERP web app with React, Vite and SignalR", "date": "Oct 2026" },
+    { "message": "Ship a Chinese learning site covering HSK 1 to 6", "date": "Oct 2026" },
+    { "message": "Join GitHub", "date": "Mar 2023" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "React Router", "icon": "reactrouter" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "npm", "icon": "npm" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "SignalR", "icon": "signalr" },
+    { "name": "Tesseract.js", "icon": "tesseract" },
+    { "name": "Hanzi Writer", "icon": "hanzi" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Oxlint", "icon": "oxc" }
+  ],
+  "projects": [
+    {
+      "name": "erp_web_reactjs",
+      "url": "https://github.com/CyberDungNT/erp_web_reactjs",
+      "description": "Web client for an ERP system, talking to an ASP.NET Core API and ready to run on mock data.",
+      "language": "JavaScript",
+      "tags": ["react", "vite", "erp"]
+    },
+    {
+      "name": "chinese_learning_website",
+      "url": "https://github.com/CyberDungNT/chinese_learning_website",
+      "description": "Learn Chinese in Vietnamese: pinyin, stroke order, flashcards and all 4,991 HSK 1 to 6 words.",
+      "language": "JavaScript",
+      "tags": ["react", "hsk", "flashcards"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/_nguyen.tien.dung_" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/CyberDungNT" },
+    { "label": "Facebook", "icon": "facebook", "url": "https://web.facebook.com/nguyentiendunggggg" },
+    { "label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/@nguyentiendung34" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
