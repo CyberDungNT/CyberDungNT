@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats (sample data): 480 commits, 36 prs, 12 issues, 25 stars, 9 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages (sample data): JavaScript 52%, CSS 21%, C# 13%, HTML 9%, Shell 5%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 54 commits, 0 prs, 0 issues, 0 stars, 3 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 78%, CSS 22%, HTML &lt;1%, C# &lt;1%, Batchfile &lt;1%, VBScript &lt;1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions (sample data): 861 in the last year, current streak 0 days, longest streak 28 days"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 1,286 in the last year, current streak 23 days, longest streak 23 days"></picture>
 </p>
 
 <p align="center">
